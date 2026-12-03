@@ -20,7 +20,7 @@ def obtener_usuario_actual(request: Request):
         )
 
     peticion = PeticionHTTP(
-        "http://webapp:5000/sesion-actual",
+        "http://webapp:80/sesion-actual",
         headers={"Cookie": cookie}
     )
 
